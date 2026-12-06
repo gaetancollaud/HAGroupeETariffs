@@ -52,6 +52,26 @@ Cheapest upcoming slot, as a template:
    | sort(attribute='value') | first }}
 ```
 
+Forecast chart with [Plotly Graph Card](https://github.com/dbuezas/lovelace-plotly-graph-card) (HACS), from 6 h ago to 30 h ahead:
+
+![Forecast chart](assets/forecast-chart.png)
+
+```yaml
+type: custom:plotly-graph
+hours_to_show: 36
+time_offset: 30h
+entities:
+  - entity: sensor.groupe_e_vario_price
+    name: Price forecast
+    type: bar
+    filters:
+      - fn: |
+          ({hass}) => {
+            const p = hass.states["sensor.groupe_e_vario_price"].attributes.prices || [];
+            return { xs: p.map(e => new Date(e.start)), ys: p.map(e => e.value) };
+          }
+```
+
 Automation trigger when the price goes negative:
 
 ```yaml
