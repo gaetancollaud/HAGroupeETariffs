@@ -1,0 +1,31 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Groupe E Tariffs",
+        "description": "Pick the Groupe E tariff to track. Prices are published the day before, in 15-minute slots.",
+        "data": {
+          "tariff": "Tariff"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "This tariff is already configured."
+    }
+  },
+  "selector": {
+    "tariff": {
+      "options": {
+        "vario": "VARIO (dynamic)",
+        "double": "DOUBLE (peak / off-peak)"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "integrated": { "name": "Price" },
+      "grid": { "name": "Grid price" },
+      "feed_in": { "name": "Feed-in price" }
+    }
+  }
+}

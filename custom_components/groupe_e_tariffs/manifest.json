@@ -1,0 +1,12 @@
+{
+  "domain": "groupe_e_tariffs",
+  "name": "Groupe E Tariffs",
+  "codeowners": ["@gaetancollaud"],
+  "config_flow": true,
+  "documentation": "https://github.com/gaetancollaud/HAGroupeETariffs",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/gaetancollaud/HAGroupeETariffs/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
