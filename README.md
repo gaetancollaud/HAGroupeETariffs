@@ -1,6 +1,5 @@
 # Groupe E Tariffs for Home Assistant
 
-[![hacs](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://hacs.xyz)
 [![Validate](https://github.com/gaetancollaud/HAGroupeETariffs/actions/workflows/validate.yml/badge.svg)](https://github.com/gaetancollaud/HAGroupeETariffs/actions/workflows/validate.yml)
 
 Dynamic electricity prices from [Groupe E](https://www.groupe-e.ch) (Switzerland) in Home Assistant.
@@ -11,15 +10,16 @@ Data comes from Groupe E's public [tariff API v2](https://groupeeapimanagement.d
 
 ## Install
 
-### HACS
+Requires Home Assistant **2026.12** or newer.
 
-1. HACS → ⋮ → **Custom repositories** → add `https://github.com/gaetancollaud/HAGroupeETariffs`, type **Integration**.
-2. Install **Groupe E Tariffs**, restart Home Assistant.
-3. **Settings → Devices & services → Add integration → Groupe E Tariffs**, pick your tariff.
+### Marketplace
+
+1. Install **Groupe E Tariffs** from the Home Assistant marketplace, restart Home Assistant.
+2. **Settings → Devices & services → Add integration → Groupe E Tariffs**, pick your tariff.
 
 ### Manual
 
-Copy `custom_components/groupe_e_tariffs` into your `<config>/custom_components/`, restart, then step 3 above.
+Copy `custom_components/groupe_e_tariffs` into your `<config>/custom_components/`, restart, then step 2 above.
 
 ## Entities
 

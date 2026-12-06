@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Pylon. Dark variant: swap #1E3A5F for #D6E0EA (see README / regen command). -->
+  <g fill="none" stroke="#1E3A5F" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M150 480 L226 60 L256 28 L286 60 L362 480"/>
+    <path d="M110 120 H402 M140 200 H372"/>
+    <path d="M110 120 L215 170 M402 120 L297 170"/>
+    <path d="M110 120 V156 M402 120 V156 M140 200 V236 M372 200 V236"/>
+    <path d="M201 200 L333 320 M311 200 L179 320 M179 320 L362 480 M333 320 L150 480"/>
+  </g>
+  <!-- Coin -->
+  <circle cx="368" cy="372" r="118" fill="#F5A623" stroke="#FFFFFF" stroke-width="14"/>
+  <text x="368" y="372" font-family="DejaVu Sans" font-weight="bold" font-size="170"
+        fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">$</text>
+</svg>
