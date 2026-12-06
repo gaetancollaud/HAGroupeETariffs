@@ -14,6 +14,8 @@ Requires Home Assistant **2026.12** or newer.
 
 ### Marketplace
 
+[![Open your Home Assistant instance and open this repository in HACS.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=gaetancollaud&repository=HAGroupeETariffs&category=integration)
+
 1. Install **Groupe E Tariffs** from the Home Assistant marketplace, restart Home Assistant.
 2. **Settings → Devices & services → Add integration → Groupe E Tariffs**, pick your tariff.
 
